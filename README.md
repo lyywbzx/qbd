@@ -1,2 +1,11 @@
-# qbd
 网曝热门事件劲爆视频在线观看黑暗爆料在线观看免费高清
+
+List接口代表一个有序、可重复的集合，就像一个有序的清单，每个元素都有其对应的顺序索引。常见的实现类有ArrayList和LinkedList，ArrayList基于动态数组实现，查询效率高，但增删元素时可能需要移动大量元素；LinkedList基于双向链表实现，增删元素效率高，但随机访问元素时需要遍历链表，效率较低。
+
+Set接口代表一个无序、不可重复的集合，就像一个独特物品的收纳盒，里面的元素不能重复。常见的实现类有HashSet、LinkedHashSet和TreeSet。HashSet基于哈希表实现，插入、删除和查找操作的时间复杂度通常为 O (1)，但不保证元素的遍历顺序；LinkedHashSet在哈希表的基础上维护了一个双向链表，因此可以保证元素的插入顺序；TreeSet基于红黑树实现，元素会按照自然顺序或自定义顺序排序。
+
+Queue接口用于模拟队列这种数据结构，遵循先进先出（FIFO）的原则，就像排队买票一样，先到的先处理。常见的实现类有PriorityQueue和LinkedList，PriorityQueue基于堆结构实现，可以根据元素的优先级进行排序；LinkedList既可以作为链表使用，也可以作为队列使用。
+
+再看Map接口，它和Collection接口不同，它存储的是键值对（Key - Value）形式的数据，就像一本字典，通过键可以快速查找对应的值。Map接口的常见实现类有HashMap、LinkedHashMap、TreeMap和Hashtable。HashMap基于哈希表实现，查询效率高，允许一个null键和多个null值，但不保证元素的顺序；LinkedHashMap继承自HashMap，通过维护一个双向链表来保持元素的插入顺序或访问顺序；TreeMap基于红黑树实现，键会按照自然顺序或自定义顺序排序；Hashtable是一个古老的实现类，线程安全，但不允许null键和null值，性能相对较低。
+
+下面是 Java 集合体系的类图，通过这个图可以更直观地了解它们之间的关系：
